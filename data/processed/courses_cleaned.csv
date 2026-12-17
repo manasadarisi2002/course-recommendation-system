@@ -1,0 +1,596 @@
+id,title,provider,domain,level,duration,skills,career_paths,prerequisites,description,url,course_text
+P001,Python for Everybody Specialization,Coursera (Univ. of Michigan),Programming Fundamentals,Beginner,2-3 months,Python; Data Structures; Web Scraping; SQL Basics,Backend Developer; Data Analyst; AI Engineer; Automation Engineer,None,"Zero-to-hero Python sequence covering syntax, data structures, working with files/APIs, and basic databases. Common starting point for almost every software/data track.",https://www.coursera.org/specializations/python,"Course: Python for Everybody Specialization
+
+Provider: Coursera (Univ. of Michigan)
+
+Domain: Programming Fundamentals
+
+Level: Beginner
+
+Duration: 2-3 months
+
+Skills: Python; Data Structures; Web Scraping; SQL Basics
+
+Career Paths: Backend Developer; Data Analyst; AI Engineer; Automation Engineer
+
+Prerequisites: None
+
+Description: Zero-to-hero Python sequence covering syntax, data structures, working with files/APIs, and basic databases. Common starting point for almost every software/data track."
+P002,Java Programming and Software Engineering Fundamentals,Coursera (Duke University),Programming Fundamentals,Beginner,4-5 months,Java; OOP; Data Structures; Unit Testing; Software Design,Backend Developer; Android Developer; Software Engineer,None,"Covers Java syntax, object-oriented design, and software engineering practices like testing and code review, building toward small real applications.",https://www.coursera.org/specializations/java-programming,"Course: Java Programming and Software Engineering Fundamentals
+
+Provider: Coursera (Duke University)
+
+Domain: Programming Fundamentals
+
+Level: Beginner
+
+Duration: 4-5 months
+
+Skills: Java; OOP; Data Structures; Unit Testing; Software Design
+
+Career Paths: Backend Developer; Android Developer; Software Engineer
+
+Prerequisites: None
+
+Description: Covers Java syntax, object-oriented design, and software engineering practices like testing and code review, building toward small real applications."
+P003,CS50: Introduction to Computer Science,edX / Harvard (free),Programming Fundamentals,Beginner,10-12 weeks,C; Python; SQL; Algorithms; Data Structures; Web Development Basics,Software Engineer; Backend Developer; Full Stack Developer,None,"Harvard's broad, rigorous intro to computer science covering algorithms, data structures, memory, and a tour of several languages, widely used as a foundation before specializing.",https://cs50.harvard.edu/x/,"Course: CS50: Introduction to Computer Science
+
+Provider: edX / Harvard (free)
+
+Domain: Programming Fundamentals
+
+Level: Beginner
+
+Duration: 10-12 weeks
+
+Skills: C; Python; SQL; Algorithms; Data Structures; Web Development Basics
+
+Career Paths: Software Engineer; Backend Developer; Full Stack Developer
+
+Prerequisites: None
+
+Description: Harvard's broad, rigorous intro to computer science covering algorithms, data structures, memory, and a tour of several languages, widely used as a foundation before specializing."
+P004,Meta Front-End Developer Professional Certificate,Coursera (Meta),Web Development,Beginner-Intermediate,5-7 months,HTML; CSS; JavaScript; React; UI/UX Basics; Git,Front-End Developer; Full Stack Developer; Web Developer,None,Meta's structured front-end path covering HTML/CSS/JS fundamentals through to building React applications and version control workflows.,https://www.coursera.org/professional-certificates/meta-front-end-developer,"Course: Meta Front-End Developer Professional Certificate
+
+Provider: Coursera (Meta)
+
+Domain: Web Development
+
+Level: Beginner-Intermediate
+
+Duration: 5-7 months
+
+Skills: HTML; CSS; JavaScript; React; UI/UX Basics; Git
+
+Career Paths: Front-End Developer; Full Stack Developer; Web Developer
+
+Prerequisites: None
+
+Description: Meta's structured front-end path covering HTML/CSS/JS fundamentals through to building React applications and version control workflows."
+P005,Meta Back-End Developer Professional Certificate,Coursera (Meta),Web Development,Intermediate,5-7 months,Python; Django; APIs; Databases; Version Control,Back-End Developer; Full Stack Developer,Basic programming,"Covers server-side development with Python and Django, REST API design, database integration, and cloud deployment basics.",https://www.coursera.org/professional-certificates/meta-back-end-developer,"Course: Meta Back-End Developer Professional Certificate
+
+Provider: Coursera (Meta)
+
+Domain: Web Development
+
+Level: Intermediate
+
+Duration: 5-7 months
+
+Skills: Python; Django; APIs; Databases; Version Control
+
+Career Paths: Back-End Developer; Full Stack Developer
+
+Prerequisites: Basic programming
+
+Description: Covers server-side development with Python and Django, REST API design, database integration, and cloud deployment basics."
+P006,The Odin Project — Full Stack JavaScript,The Odin Project (free),Web Development,Beginner-Intermediate,Self-paced (4-6 months),HTML; CSS; JavaScript; Node.js; Express; MongoDB; Git,Full Stack Developer; Web Developer,None,"Free, project-based full-stack curriculum taking learners from HTML/CSS through a complete JavaScript/Node.js stack, with real projects instead of video lectures.",https://www.theodinproject.com/,"Course: The Odin Project — Full Stack JavaScript
+
+Provider: The Odin Project (free)
+
+Domain: Web Development
+
+Level: Beginner-Intermediate
+
+Duration: Self-paced (4-6 months)
+
+Skills: HTML; CSS; JavaScript; Node.js; Express; MongoDB; Git
+
+Career Paths: Full Stack Developer; Web Developer
+
+Prerequisites: None
+
+Description: Free, project-based full-stack curriculum taking learners from HTML/CSS through a complete JavaScript/Node.js stack, with real projects instead of video lectures."
+P007,Google Data Analytics Professional Certificate,Coursera (Google),Data Analytics,Beginner,3-6 months,Spreadsheets; SQL; Tableau; R Programming; Data Cleaning; Data Visualization,Data Analyst; Business Analyst,None,"Entry-level certificate covering the full analytics workflow: cleaning, analyzing, and visualizing data using spreadsheets, SQL, R, and Tableau, plus case-study capstone.",https://www.coursera.org/professional-certificates/google-data-analytics,"Course: Google Data Analytics Professional Certificate
+
+Provider: Coursera (Google)
+
+Domain: Data Analytics
+
+Level: Beginner
+
+Duration: 3-6 months
+
+Skills: Spreadsheets; SQL; Tableau; R Programming; Data Cleaning; Data Visualization
+
+Career Paths: Data Analyst; Business Analyst
+
+Prerequisites: None
+
+Description: Entry-level certificate covering the full analytics workflow: cleaning, analyzing, and visualizing data using spreadsheets, SQL, R, and Tableau, plus case-study capstone."
+P008,IBM Data Science Professional Certificate,Coursera (IBM),Data Science,Beginner-Intermediate,3-5 months,Python; SQL; Data Visualization; Machine Learning Basics; Jupyter,Data Scientist; Data Analyst; Machine Learning Engineer,None,"Broad data science onboarding covering Python, SQL, data analysis, visualization, and an introduction to machine learning, with applied labs throughout.",https://www.coursera.org/professional-certificates/ibm-data-science,"Course: IBM Data Science Professional Certificate
+
+Provider: Coursera (IBM)
+
+Domain: Data Science
+
+Level: Beginner-Intermediate
+
+Duration: 3-5 months
+
+Skills: Python; SQL; Data Visualization; Machine Learning Basics; Jupyter
+
+Career Paths: Data Scientist; Data Analyst; Machine Learning Engineer
+
+Prerequisites: None
+
+Description: Broad data science onboarding covering Python, SQL, data analysis, visualization, and an introduction to machine learning, with applied labs throughout."
+P009,Google IT Support Professional Certificate,Coursera (Google),IT Support / Systems,Beginner,3-6 months,Troubleshooting; Networking Basics; Linux; System Administration; Customer Service,IT Support Specialist; Help Desk Technician; Systems Administrator,None,"Entry-level IT certificate covering troubleshooting, networking, operating systems, and system administration — a common on-ramp into tech careers with no coding background required.",https://www.coursera.org/professional-certificates/google-it-support,"Course: Google IT Support Professional Certificate
+
+Provider: Coursera (Google)
+
+Domain: IT Support / Systems
+
+Level: Beginner
+
+Duration: 3-6 months
+
+Skills: Troubleshooting; Networking Basics; Linux; System Administration; Customer Service
+
+Career Paths: IT Support Specialist; Help Desk Technician; Systems Administrator
+
+Prerequisites: None
+
+Description: Entry-level IT certificate covering troubleshooting, networking, operating systems, and system administration — a common on-ramp into tech careers with no coding background required."
+P010,Google Cybersecurity Professional Certificate,Coursera (Google),Cybersecurity,Beginner,3-6 months,Network Security; SIEM Tools; Linux; Python Basics; Incident Response,Cybersecurity Analyst; SOC Analyst,None,"Covers security fundamentals, threat detection, network defense, and use of tools like SIEM and IDS, aimed at people entering security analyst roles with no prior experience.",https://www.coursera.org/professional-certificates/google-cybersecurity,"Course: Google Cybersecurity Professional Certificate
+
+Provider: Coursera (Google)
+
+Domain: Cybersecurity
+
+Level: Beginner
+
+Duration: 3-6 months
+
+Skills: Network Security; SIEM Tools; Linux; Python Basics; Incident Response
+
+Career Paths: Cybersecurity Analyst; SOC Analyst
+
+Prerequisites: None
+
+Description: Covers security fundamentals, threat detection, network defense, and use of tools like SIEM and IDS, aimed at people entering security analyst roles with no prior experience."
+P011,CompTIA Security+ Certification Prep,CompTIA / various providers,Cybersecurity,Intermediate,2-3 months,Network Security; Cryptography; Risk Management; Compliance,Cybersecurity Analyst; Network Security Engineer,Basic networking knowledge,"Vendor-neutral security certification covering core security concepts, risk management, and cryptography, widely recognized as a baseline credential for security roles.",https://www.comptia.org/certifications/security,"Course: CompTIA Security+ Certification Prep
+
+Provider: CompTIA / various providers
+
+Domain: Cybersecurity
+
+Level: Intermediate
+
+Duration: 2-3 months
+
+Skills: Network Security; Cryptography; Risk Management; Compliance
+
+Career Paths: Cybersecurity Analyst; Network Security Engineer
+
+Prerequisites: Basic networking knowledge
+
+Description: Vendor-neutral security certification covering core security concepts, risk management, and cryptography, widely recognized as a baseline credential for security roles."
+P012,AWS Certified Cloud Practitioner,AWS Training / Coursera,Cloud Computing,Beginner,1-2 months,AWS Fundamentals; Cloud Concepts; Billing & Pricing; Cloud Security Basics,Cloud Support Associate; Cloud Engineer; DevOps Engineer,None,"Foundational AWS certification covering core cloud concepts, AWS services overview, security, and pricing models — the standard entry point into cloud roles.",https://aws.amazon.com/certification/certified-cloud-practitioner/,"Course: AWS Certified Cloud Practitioner
+
+Provider: AWS Training / Coursera
+
+Domain: Cloud Computing
+
+Level: Beginner
+
+Duration: 1-2 months
+
+Skills: AWS Fundamentals; Cloud Concepts; Billing & Pricing; Cloud Security Basics
+
+Career Paths: Cloud Support Associate; Cloud Engineer; DevOps Engineer
+
+Prerequisites: None
+
+Description: Foundational AWS certification covering core cloud concepts, AWS services overview, security, and pricing models — the standard entry point into cloud roles."
+P013,AWS Certified Solutions Architect – Associate,AWS Training,Cloud Computing,Intermediate,2-3 months,AWS Architecture; EC2; S3; VPC; IAM; High Availability Design,Cloud Engineer; Solutions Architect; DevOps Engineer,AWS Cloud Practitioner or equivalent experience,"Covers designing available, cost-efficient, fault-tolerant systems on AWS — the most widely held professional cloud certification for architecture-focused roles.",https://aws.amazon.com/certification/certified-solutions-architect-associate/,"Course: AWS Certified Solutions Architect – Associate
+
+Provider: AWS Training
+
+Domain: Cloud Computing
+
+Level: Intermediate
+
+Duration: 2-3 months
+
+Skills: AWS Architecture; EC2; S3; VPC; IAM; High Availability Design
+
+Career Paths: Cloud Engineer; Solutions Architect; DevOps Engineer
+
+Prerequisites: AWS Cloud Practitioner or equivalent experience
+
+Description: Covers designing available, cost-efficient, fault-tolerant systems on AWS — the most widely held professional cloud certification for architecture-focused roles."
+P014,IBM DevOps and Software Engineering Professional Certificate,Coursera (IBM),DevOps,Intermediate,3-5 months,CI/CD; Docker; Kubernetes; Git; Agile; Microservices,DevOps Engineer; Site Reliability Engineer; Backend Developer,Basic programming,"Covers the DevOps toolchain: containerization with Docker, orchestration with Kubernetes, CI/CD pipelines, and agile practices for shipping software reliably.",https://www.coursera.org/professional-certificates/devops-and-software-engineering,"Course: IBM DevOps and Software Engineering Professional Certificate
+
+Provider: Coursera (IBM)
+
+Domain: DevOps
+
+Level: Intermediate
+
+Duration: 3-5 months
+
+Skills: CI/CD; Docker; Kubernetes; Git; Agile; Microservices
+
+Career Paths: DevOps Engineer; Site Reliability Engineer; Backend Developer
+
+Prerequisites: Basic programming
+
+Description: Covers the DevOps toolchain: containerization with Docker, orchestration with Kubernetes, CI/CD pipelines, and agile practices for shipping software reliably."
+P015,Google Android Developer Professional Certificate,Coursera / Google,Mobile Development,Beginner-Intermediate,4-6 months,Kotlin; Android Studio; Jetpack Compose; Mobile UI Design,Android Developer; Mobile Developer,Basic programming,"Covers building native Android apps using Kotlin and Jetpack Compose, from UI basics through app architecture and publishing.",https://www.coursera.org/professional-certificates/google-android-developer,"Course: Google Android Developer Professional Certificate
+
+Provider: Coursera / Google
+
+Domain: Mobile Development
+
+Level: Beginner-Intermediate
+
+Duration: 4-6 months
+
+Skills: Kotlin; Android Studio; Jetpack Compose; Mobile UI Design
+
+Career Paths: Android Developer; Mobile Developer
+
+Prerequisites: Basic programming
+
+Description: Covers building native Android apps using Kotlin and Jetpack Compose, from UI basics through app architecture and publishing."
+P016,Meta iOS Developer Professional Certificate,Coursera (Meta),Mobile Development,Beginner-Intermediate,5-7 months,Swift; SwiftUI; Xcode; Mobile App Design,iOS Developer; Mobile Developer,None,"Covers iOS app development with Swift and SwiftUI, from fundamentals through building and deploying full applications on Xcode.",https://www.coursera.org/professional-certificates/meta-ios-developer,"Course: Meta iOS Developer Professional Certificate
+
+Provider: Coursera (Meta)
+
+Domain: Mobile Development
+
+Level: Beginner-Intermediate
+
+Duration: 5-7 months
+
+Skills: Swift; SwiftUI; Xcode; Mobile App Design
+
+Career Paths: iOS Developer; Mobile Developer
+
+Prerequisites: None
+
+Description: Covers iOS app development with Swift and SwiftUI, from fundamentals through building and deploying full applications on Xcode."
+P017,CFI Financial Modeling & Valuation Analyst (FMVA),Corporate Finance Institute,Finance,Beginner-Intermediate,Self-paced (3-6 months),Excel Modeling; Valuation; Financial Statements; Forecasting,Financial Analyst; Investment Banking Analyst,Basic finance/accounting knowledge,"Widely recognized finance credential covering Excel-based financial modeling, company valuation, and forecasting used in corporate finance and investment banking roles.",https://corporatefinanceinstitute.com/certifications/fmva-program/,"Course: CFI Financial Modeling & Valuation Analyst (FMVA)
+
+Provider: Corporate Finance Institute
+
+Domain: Finance
+
+Level: Beginner-Intermediate
+
+Duration: Self-paced (3-6 months)
+
+Skills: Excel Modeling; Valuation; Financial Statements; Forecasting
+
+Career Paths: Financial Analyst; Investment Banking Analyst
+
+Prerequisites: Basic finance/accounting knowledge
+
+Description: Widely recognized finance credential covering Excel-based financial modeling, company valuation, and forecasting used in corporate finance and investment banking roles."
+P018,Google UX Design Professional Certificate,Coursera (Google),Design,Beginner,3-6 months,User Research; Wireframing; Figma; Prototyping; Usability Testing,UX Designer; Product Designer,None,"Covers the full UX design process from research and wireframing to prototyping and usability testing in Figma, with a portfolio-building capstone.",https://www.coursera.org/professional-certificates/google-ux-design,"Course: Google UX Design Professional Certificate
+
+Provider: Coursera (Google)
+
+Domain: Design
+
+Level: Beginner
+
+Duration: 3-6 months
+
+Skills: User Research; Wireframing; Figma; Prototyping; Usability Testing
+
+Career Paths: UX Designer; Product Designer
+
+Prerequisites: None
+
+Description: Covers the full UX design process from research and wireframing to prototyping and usability testing in Figma, with a portfolio-building capstone."
+P019,Google Project Management Professional Certificate,Coursera (Google),Project Management,Beginner,3-6 months,Agile; Scrum; Project Planning; Stakeholder Management; Risk Management,Project Manager; Scrum Master; Program Coordinator,None,"Covers traditional and Agile project management methodologies, planning, budgeting, and stakeholder communication, aimed at people entering PM roles.",https://www.coursera.org/professional-certificates/google-project-management,"Course: Google Project Management Professional Certificate
+
+Provider: Coursera (Google)
+
+Domain: Project Management
+
+Level: Beginner
+
+Duration: 3-6 months
+
+Skills: Agile; Scrum; Project Planning; Stakeholder Management; Risk Management
+
+Career Paths: Project Manager; Scrum Master; Program Coordinator
+
+Prerequisites: None
+
+Description: Covers traditional and Agile project management methodologies, planning, budgeting, and stakeholder communication, aimed at people entering PM roles."
+P020,Database Design and SQL Programming,Coursera (various)/Udemy,Data / Backend,Beginner,1-2 months,SQL; Relational Database Design; Normalization; Query Optimization,Database Administrator; Backend Developer; Data Analyst,None,"Covers relational database theory, schema design, normalization, and writing efficient SQL queries — foundational for nearly any data or backend role.",https://www.coursera.org/learn/sql-for-data-science,"Course: Database Design and SQL Programming
+
+Provider: Coursera (various)/Udemy
+
+Domain: Data / Backend
+
+Level: Beginner
+
+Duration: 1-2 months
+
+Skills: SQL; Relational Database Design; Normalization; Query Optimization
+
+Career Paths: Database Administrator; Backend Developer; Data Analyst
+
+Prerequisites: None
+
+Description: Covers relational database theory, schema design, normalization, and writing efficient SQL queries — foundational for nearly any data or backend role."
+P021,Full Stack Open,University of Helsinki (free),Web Development,Intermediate,Self-paced (3-4 months),React; Redux; Node.js; GraphQL; TypeScript; Testing,Full Stack Developer; Front-End Developer,JavaScript fundamentals,"Deep, free full-stack curriculum built around React, Redux, Node.js, GraphQL, and TypeScript, with a strong focus on modern testing practices.",https://fullstackopen.com/en/,"Course: Full Stack Open
+
+Provider: University of Helsinki (free)
+
+Domain: Web Development
+
+Level: Intermediate
+
+Duration: Self-paced (3-4 months)
+
+Skills: React; Redux; Node.js; GraphQL; TypeScript; Testing
+
+Career Paths: Full Stack Developer; Front-End Developer
+
+Prerequisites: JavaScript fundamentals
+
+Description: Deep, free full-stack curriculum built around React, Redux, Node.js, GraphQL, and TypeScript, with a strong focus on modern testing practices."
+P022,Data Engineering Zoomcamp,DataTalksClub (free),Data Engineering,Intermediate,Self-paced (2-3 months),Data Pipelines; Airflow; dbt; Spark; Cloud Data Warehousing,Data Engineer; Analytics Engineer,SQL; Python,"Free, project-based course on building data pipelines, orchestration, batch and streaming processing, and cloud data warehouse workflows.",https://github.com/DataTalksClub/data-engineering-zoomcamp,"Course: Data Engineering Zoomcamp
+
+Provider: DataTalksClub (free)
+
+Domain: Data Engineering
+
+Level: Intermediate
+
+Duration: Self-paced (2-3 months)
+
+Skills: Data Pipelines; Airflow; dbt; Spark; Cloud Data Warehousing
+
+Career Paths: Data Engineer; Analytics Engineer
+
+Prerequisites: SQL; Python
+
+Description: Free, project-based course on building data pipelines, orchestration, batch and streaming processing, and cloud data warehouse workflows."
+P023,CKA: Certified Kubernetes Administrator Prep,Linux Foundation,DevOps / Cloud,Advanced,2-3 months,Kubernetes; Container Orchestration; Cluster Administration; Networking,DevOps Engineer; Site Reliability Engineer; Cloud Engineer,Docker basics; Linux fundamentals,"Certification-prep course covering hands-on Kubernetes cluster administration, networking, storage, and troubleshooting for production environments.",https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/,"Course: CKA: Certified Kubernetes Administrator Prep
+
+Provider: Linux Foundation
+
+Domain: DevOps / Cloud
+
+Level: Advanced
+
+Duration: 2-3 months
+
+Skills: Kubernetes; Container Orchestration; Cluster Administration; Networking
+
+Career Paths: DevOps Engineer; Site Reliability Engineer; Cloud Engineer
+
+Prerequisites: Docker basics; Linux fundamentals
+
+Description: Certification-prep course covering hands-on Kubernetes cluster administration, networking, storage, and troubleshooting for production environments."
+P024,Machine Learning Specialization,Coursera (Stanford/DeepLearning.AI),AI / Machine Learning,Beginner-Intermediate,2-3 months,Supervised Learning; Unsupervised Learning; Regression; Neural Networks Basics,AI Engineer; Machine Learning Engineer; Data Scientist,Python; Basic math,"Foundational ML course covering regression, classification, and an intro to neural networks; the standard prerequisite before deep learning tracks.",https://www.coursera.org/specializations/machine-learning-introduction,"Course: Machine Learning Specialization
+
+Provider: Coursera (Stanford/DeepLearning.AI)
+
+Domain: AI / Machine Learning
+
+Level: Beginner-Intermediate
+
+Duration: 2-3 months
+
+Skills: Supervised Learning; Unsupervised Learning; Regression; Neural Networks Basics
+
+Career Paths: AI Engineer; Machine Learning Engineer; Data Scientist
+
+Prerequisites: Python; Basic math
+
+Description: Foundational ML course covering regression, classification, and an intro to neural networks; the standard prerequisite before deep learning tracks."
+P025,Deep Learning Specialization,Coursera (DeepLearning.AI),AI / Machine Learning,Intermediate,3-4 months,Neural Networks; CNNs; RNNs; TensorFlow,AI Engineer; Machine Learning Engineer; Deep Learning Engineer,Machine Learning Specialization; Python,"Five-course sequence on neural networks, CNNs for vision, sequence models for language/time series, and practical ML project structuring.",https://www.coursera.org/specializations/deep-learning,"Course: Deep Learning Specialization
+
+Provider: Coursera (DeepLearning.AI)
+
+Domain: AI / Machine Learning
+
+Level: Intermediate
+
+Duration: 3-4 months
+
+Skills: Neural Networks; CNNs; RNNs; TensorFlow
+
+Career Paths: AI Engineer; Machine Learning Engineer; Deep Learning Engineer
+
+Prerequisites: Machine Learning Specialization; Python
+
+Description: Five-course sequence on neural networks, CNNs for vision, sequence models for language/time series, and practical ML project structuring."
+P026,LangChain for LLM Application Development,DeepLearning.AI (short course),AI / Machine Learning,Intermediate,1-2 hours,LangChain; RAG Basics; LLM Orchestration,AI Engineer; LLM Engineer,Python; Prompt engineering basics,"Hands-on short course on building LLM applications with LangChain, covering chains, memory, and question-answering over documents.",https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/,"Course: LangChain for LLM Application Development
+
+Provider: DeepLearning.AI (short course)
+
+Domain: AI / Machine Learning
+
+Level: Intermediate
+
+Duration: 1-2 hours
+
+Skills: LangChain; RAG Basics; LLM Orchestration
+
+Career Paths: AI Engineer; LLM Engineer
+
+Prerequisites: Python; Prompt engineering basics
+
+Description: Hands-on short course on building LLM applications with LangChain, covering chains, memory, and question-answering over documents."
+P027,Excel Skills for Business Specialization,Coursera (Macquarie University),Business / Office Skills,Beginner,2-4 months,Excel; Formulas; Pivot Tables; Data Analysis Basics,Business Analyst; Financial Analyst; Operations Analyst,None,"Covers Excel from fundamentals through advanced formulas, pivot tables, and dashboards, aimed at business and analyst roles rather than developers.",https://www.coursera.org/specializations/excel,"Course: Excel Skills for Business Specialization
+
+Provider: Coursera (Macquarie University)
+
+Domain: Business / Office Skills
+
+Level: Beginner
+
+Duration: 2-4 months
+
+Skills: Excel; Formulas; Pivot Tables; Data Analysis Basics
+
+Career Paths: Business Analyst; Financial Analyst; Operations Analyst
+
+Prerequisites: None
+
+Description: Covers Excel from fundamentals through advanced formulas, pivot tables, and dashboards, aimed at business and analyst roles rather than developers."
+P028,Introduction to Digital Marketing,Coursera / Google,Marketing,Beginner,1-3 months,SEO; SEM; Social Media Marketing; Google Analytics,Digital Marketing Specialist; Marketing Analyst,None,"Covers core digital marketing channels — SEO, paid search, social, and analytics — for people moving into marketing roles rather than technical ones.",https://www.coursera.org/professional-certificates/google-digital-marketing-ecommerce,"Course: Introduction to Digital Marketing
+
+Provider: Coursera / Google
+
+Domain: Marketing
+
+Level: Beginner
+
+Duration: 1-3 months
+
+Skills: SEO; SEM; Social Media Marketing; Google Analytics
+
+Career Paths: Digital Marketing Specialist; Marketing Analyst
+
+Prerequisites: None
+
+Description: Covers core digital marketing channels — SEO, paid search, social, and analytics — for people moving into marketing roles rather than technical ones."
+P029,C# Programming for Unity Game Development,Coursera (various)/Unity Learn,Game Development,Beginner-Intermediate,2-3 months,C#; Unity Engine; Game Physics; 2D/3D Design Basics,Game Developer; Software Engineer,Basic programming helpful,"Covers C# fundamentals in the context of building games with Unity, including physics, animation, and basic game architecture.",https://learn.unity.com/,"Course: C# Programming for Unity Game Development
+
+Provider: Coursera (various)/Unity Learn
+
+Domain: Game Development
+
+Level: Beginner-Intermediate
+
+Duration: 2-3 months
+
+Skills: C#; Unity Engine; Game Physics; 2D/3D Design Basics
+
+Career Paths: Game Developer; Software Engineer
+
+Prerequisites: Basic programming helpful
+
+Description: Covers C# fundamentals in the context of building games with Unity, including physics, animation, and basic game architecture."
+P030,CompTIA A+ Certification Prep,CompTIA,IT Support / Systems,Beginner,1-3 months,Hardware; Operating Systems; Networking Basics; Troubleshooting,IT Support Specialist; Help Desk Technician,None,"Entry-level IT certification covering hardware, OS installation, networking, and troubleshooting — often the very first credential for IT support careers.",https://www.comptia.org/certifications/a,"Course: CompTIA A+ Certification Prep
+
+Provider: CompTIA
+
+Domain: IT Support / Systems
+
+Level: Beginner
+
+Duration: 1-3 months
+
+Skills: Hardware; Operating Systems; Networking Basics; Troubleshooting
+
+Career Paths: IT Support Specialist; Help Desk Technician
+
+Prerequisites: None
+
+Description: Entry-level IT certification covering hardware, OS installation, networking, and troubleshooting — often the very first credential for IT support careers."
+P031,Product Management Fundamentals,Coursera / various,Product Management,Beginner,1-2 months,Product Strategy; Roadmapping; User Research; Stakeholder Communication,Product Manager; Associate Product Manager,None,"Introduces the core responsibilities of product management: defining strategy, prioritizing roadmaps, and working cross-functionally with engineering and design.",https://www.coursera.org/learn/uva-darden-digital-product-management,"Course: Product Management Fundamentals
+
+Provider: Coursera / various
+
+Domain: Product Management
+
+Level: Beginner
+
+Duration: 1-2 months
+
+Skills: Product Strategy; Roadmapping; User Research; Stakeholder Communication
+
+Career Paths: Product Manager; Associate Product Manager
+
+Prerequisites: None
+
+Description: Introduces the core responsibilities of product management: defining strategy, prioritizing roadmaps, and working cross-functionally with engineering and design."
+P032,Certified Ethical Hacker (CEH) Prep,EC-Council,Cybersecurity,Advanced,2-3 months,Penetration Testing; Vulnerability Assessment; Network Exploits; Security Tools,Penetration Tester; Cybersecurity Analyst,CompTIA Security+ or equivalent experience,"Offensive-security-focused certification covering penetration testing methodology, common exploits, and the tools used to assess system vulnerabilities.",https://www.eccouncil.org/train-certify/certified-ethical-hacker-ceh/,"Course: Certified Ethical Hacker (CEH) Prep
+
+Provider: EC-Council
+
+Domain: Cybersecurity
+
+Level: Advanced
+
+Duration: 2-3 months
+
+Skills: Penetration Testing; Vulnerability Assessment; Network Exploits; Security Tools
+
+Career Paths: Penetration Tester; Cybersecurity Analyst
+
+Prerequisites: CompTIA Security+ or equivalent experience
+
+Description: Offensive-security-focused certification covering penetration testing methodology, common exploits, and the tools used to assess system vulnerabilities."
+P033,Google Advanced Data Analytics Professional Certificate,Coursera (Google),Data Science,Intermediate,3-6 months,Python; Statistics; Machine Learning Basics; Data Storytelling,Data Analyst; Junior Data Scientist,Google Data Analytics Certificate or equivalent,"Builds on foundational analytics skills with Python, statistical analysis, and an introduction to machine learning, aimed at analysts moving toward data science.",https://www.coursera.org/professional-certificates/google-advanced-data-analytics,"Course: Google Advanced Data Analytics Professional Certificate
+
+Provider: Coursera (Google)
+
+Domain: Data Science
+
+Level: Intermediate
+
+Duration: 3-6 months
+
+Skills: Python; Statistics; Machine Learning Basics; Data Storytelling
+
+Career Paths: Data Analyst; Junior Data Scientist
+
+Prerequisites: Google Data Analytics Certificate or equivalent
+
+Description: Builds on foundational analytics skills with Python, statistical analysis, and an introduction to machine learning, aimed at analysts moving toward data science."
+P034,Terraform: Infrastructure as Code,HashiCorp Learn (free),DevOps / Cloud,Intermediate,2-4 weeks,Terraform; Infrastructure as Code; Cloud Provisioning,DevOps Engineer; Cloud Engineer; Site Reliability Engineer,Basic cloud knowledge,"Covers provisioning and managing cloud infrastructure as code using Terraform, a core skill for modern DevOps and platform engineering roles.",https://developer.hashicorp.com/terraform/tutorials,"Course: Terraform: Infrastructure as Code
+
+Provider: HashiCorp Learn (free)
+
+Domain: DevOps / Cloud
+
+Level: Intermediate
+
+Duration: 2-4 weeks
+
+Skills: Terraform; Infrastructure as Code; Cloud Provisioning
+
+Career Paths: DevOps Engineer; Cloud Engineer; Site Reliability Engineer
+
+Prerequisites: Basic cloud knowledge
+
+Description: Covers provisioning and managing cloud infrastructure as code using Terraform, a core skill for modern DevOps and platform engineering roles."
+P035,Technical Writing for Engineers,Google Developers (free),Technical Writing,Beginner,1-2 weeks,Documentation; Technical Communication; API Docs,Technical Writer; Developer Advocate,None,"Short, free course from Google on writing clear technical documentation, useful both for dedicated technical writers and engineers who document their own work.",https://developers.google.com/tech-writing,"Course: Technical Writing for Engineers
+
+Provider: Google Developers (free)
+
+Domain: Technical Writing
+
+Level: Beginner
+
+Duration: 1-2 weeks
+
+Skills: Documentation; Technical Communication; API Docs
+
+Career Paths: Technical Writer; Developer Advocate
+
+Prerequisites: None
+
+Description: Short, free course from Google on writing clear technical documentation, useful both for dedicated technical writers and engineers who document their own work."
